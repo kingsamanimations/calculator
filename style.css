@@ -1,0 +1,91 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+}
+
+.btn {
+    height: 50px;
+    width: 75px;
+    margin: 15px;
+    font-size: 25px;
+}
+
+.number {
+    border: 1px solid rgb(163, 163, 0);
+    border-radius: 10px;
+}
+
+.number:hover{
+    background-color: rgb(235, 238, 197);
+    border: 1px solid rgb(163, 163, 0);
+}
+
+.operater {
+    border: 1px solid rgb(4, 0, 255);
+    border-radius: 10px;
+}
+
+.operater:hover{
+    background-color: rgb(152, 231, 251);
+    border: 1px solid rgb(4, 0, 255);
+}
+
+.equal:hover{
+    background-color: rgb(235, 151, 179);
+    border: 1px solid red;
+}
+
+.decimal {
+    border: 1px solid orange;
+    border-radius: 10px;
+}
+
+.decimal:hover{
+    background-color: rgb(247, 224, 194);
+    border: 1px solid orange;
+}
+
+.equal {
+    border: 1px solid red;
+    border-radius: 10px;
+}
+
+.clear:hover {
+    background-color: rgb(240, 109, 233);
+    border: 1px solid rgb(183, 20, 216);
+}
+
+.clear {
+    border: 1px solid rgb(183, 20, 216);
+    border-radius: 10px;
+}
+
+.first-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.screen {
+    width: 325px;
+    border: 1px solid salmon;
+    height: 75px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.previous {
+    font-size: 20px;
+    color: rgb(116, 117, 117);
+}
+
+.current {
+    font-size: 30px;
+}
