@@ -24,12 +24,12 @@ body {
     border: 1px solid rgb(163, 163, 0);
 }
 
-.operater {
+.operator {
     border: 1px solid rgb(4, 0, 255);
     border-radius: 10px;
 }
 
-.operater:hover{
+.operator:hover{
     background-color: rgb(152, 231, 251);
     border: 1px solid rgb(4, 0, 255);
 }
